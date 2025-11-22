@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protect PDF with Encryption - Toolverse</title>
+    <meta name="description" content="Protect your PDF files with password encryption. Secure your documents with AES-256 encryption. Free online PDF protection tool.">
+    <meta name="keywords" content="protect pdf, encrypt pdf, pdf password, pdf security, pdf encryption, online tool">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-37R3LTBXF1"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-37R3LTBXF1');
+    </script>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link href="{{ url_for('static', filename='style.css') }}" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header shadow-sm sticky-top" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+        <!-- Main Navigation -->
+        <nav class="navbar navbar-expand-lg navbar-light" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important; min-height: 70px; padding: 15px 0;">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand fw-bold" href="../../index.html" style="color: #ffffff !important; font-size: 1.8rem; text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);">
+                    <i class="fas fa-tools me-2" style="color: #ffd700 !important;"></i>Toolverse
+                </a>
+
+                <!-- Mobile Toggle -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navigation Menu -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="../../index.html" style="color: #ffffff !important; font-weight: 500; margin: 0 8px; padding: 8px 16px !important; border-radius: 6px;">
+                                <i class="fas fa-home me-1"></i>Home
+                            </a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" style="color: #ffffff !important; font-weight: 500; margin: 0 8px; padding: 8px 16px !important; border-radius: 6px;">
+                                <i class="fas fa-tools me-1"></i>Tools
+                            </a>
+                            <ul class="dropdown-menu" style="border: none; box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2); border-radius: 12px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); margin-top: 10px;">
+                                <li><a class="dropdown-item" href="../../index.html#pdf-tools" style="padding: 12px 20px; color: #ffffff; border-radius: 8px; margin: 2px 8px;">PDF Tools</a></li>
+                                <li><a class="dropdown-item" href="../../index.html#image-tools" style="padding: 12px 20px; color: #ffffff; border-radius: 8px; margin: 2px 8px;">Image Tools</a></li>
+                                <li><a class="dropdown-item" href="../../index.html#seo-tools" style="padding: 12px 20px; color: #ffffff; border-radius: 8px; margin: 2px 8px;">SEO Tools</a></li>
+                                <li><a class="dropdown-item" href="../../index.html#text-tools" style="padding: 12px 20px; color: #ffffff; border-radius: 8px; margin: 2px 8px;">Text Tools</a></li>
+                                <li><a class="dropdown-item" href="../../index.html#developer-tools" style="padding: 12px 20px; color: #ffffff; border-radius: 8px; margin: 2px 8px;">Developer Tools</a></li>
+                                <li><a class="dropdown-item" href="../../index.html#math-tools" style="padding: 12px 20px; color: #ffffff; border-radius: 8px; margin: 2px 8px;">Calculators</a></li>
+                                <li><a class="dropdown-item" href="../../index.html#unit-tools" style="padding: 12px 20px; color: #ffffff; border-radius: 8px; margin: 2px 8px;">Unit Converters</a></li>
+                                <li><a class="dropdown-item" href="../../index.html#security-tools" style="padding: 12px 20px; color: #ffffff; border-radius: 8px; margin: 2px 8px;">Security Tools</a></li>
+                                <li><a class="dropdown-item" href="../../index.html#social-tools" style="padding: 12px 20px; color: #ffffff; border-radius: 8px; margin: 2px 8px;">Social Media</a></li>
+                                <li><a class="dropdown-item" href="../../index.html#misc-tools" style="padding: 12px 20px; color: #ffffff; border-radius: 8px; margin: 2px 8px;">Miscellaneous</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../../about.html" style="color: #ffffff !important; font-weight: 500; margin: 0 8px; padding: 8px 16px !important; border-radius: 6px;">
+                                <i class="fas fa-info-circle me-1"></i>About
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../../contact.html" style="color: #ffffff !important; font-weight: 500; margin: 0 8px; padding: 8px 16px !important; border-radius: 6px;">
+                                <i class="fas fa-envelope me-1"></i>Contact
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Top Ad Banner - Below Menu -->
+        <div class="ad-banner-top bg-light py-2">
+            <div class="container">
+                <div class="ad-placeholder">
+                    <div class="ad-content">
+                        <span class="text-muted">Advertisement Space</span>
+                        <div class="ad-size">728x90</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <!-- Header -->
+                <div class="text-center mb-5">
+                    <h1 class="display-4 fw-bold text-primary">
+                        <i class="fas fa-lock me-3"></i>
+                        Protect PDF with Encryption
+                    </h1>
+                    <p class="lead text-muted">
+                        Secure your PDF files with password encryption using AES-256 encryption
+                    </p>
+                </div>
+
+                <!-- Flash Messages -->
+                {% with messages = get_flashed_messages(with_categories=true) %}
+                    {% if messages %}
+                        {% for category, message in messages %}
+                            <div class="alert alert-{{ 'danger' if category == 'error' else 'success' }} alert-dismissible fade show" role="alert">
+                                <i class="fas fa-{{ 'exclamation-triangle' if category == 'error' else 'check-circle' }} me-2"></i>
+                                {{ message }}
+                                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                            </div>
+                        {% endfor %}
+                    {% endif %}
+                {% endwith %}
+
+                <!-- Upload Form -->
+                <div class="card shadow-lg border-0">
+                    <div class="card-body p-5">
+                        <form id="uploadForm" action="/protect" method="post" enctype="multipart/form-data">
+                            <!-- Drag and Drop Area -->
+                            <div class="upload-area" id="uploadArea">
+                                <div class="upload-content">
+                                    <i class="fas fa-cloud-upload-alt upload-icon"></i>
+                                    <h4 class="upload-title">Drop your PDF file here</h4>
+                                    <p class="upload-subtitle">or click to browse files</p>
+                                    <input type="file" id="fileInput" name="pdf_file" accept=".pdf" required class="d-none">
+                                    <div class="upload-info">
+                                        <small class="text-muted">
+                                            <i class="fas fa-info-circle me-1"></i>
+                                            Supported format: .pdf (Max size: 50MB)
+                                        </small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- File Info -->
+                            <div id="fileInfo" class="file-info d-none">
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-file-pdf text-primary me-3"></i>
+                                    <div class="flex-grow-1">
+                                        <h6 class="mb-1 file-name"></h6>
+                                        <small class="text-muted file-size"></small>
+                                    </div>
+                                    <button type="button" class="btn btn-outline-danger btn-sm" id="removeFile">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Password Input -->
+                            <div class="mt-4">
+                                <label for="password" class="form-label fw-bold">
+                                    <i class="fas fa-key me-2"></i>Password
+                                </label>
+                                <input type="password" class="form-control" id="password" name="password" placeholder="Enter password to protect PDF" required minlength="4">
+                                <small class="text-muted">
+                                    <i class="fas fa-info-circle me-1"></i>
+                                    Minimum 4 characters. This password will be required to open the PDF.
+                                </small>
+                            </div>
+
+                            <!-- Protect Button -->
+                            <div class="text-center mt-4">
+                                <button type="submit" id="protectBtn" class="btn btn-primary btn-lg px-5" disabled>
+                                    <i class="fas fa-shield-alt me-2"></i>
+                                    Protect PDF
+                                </button>
+                            </div>
+                        </form>
+
+                        <!-- Progress Bar -->
+                        <div id="progressContainer" class="mt-4 d-none">
+                            <div class="progress">
+                                <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 0%"></div>
+                            </div>
+                            <p class="text-center mt-2 mb-0">Encrypting your PDF...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Features Section -->
+                <div class="row mt-5">
+                    <div class="col-md-4">
+                        <div class="feature-card text-center">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h5>Secure</h5>
+                            <p class="text-muted">AES-256 encryption ensures your PDF files are protected with industry-standard security.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="feature-card text-center">
+                            <div class="feature-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <h5>Fast</h5>
+                            <p class="text-muted">Quick encryption process that protects your documents in seconds.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="feature-card text-center">
+                            <div class="feature-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h5>Responsive</h5>
+                            <p class="text-muted">Works perfectly on desktop, tablet, and mobile devices.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Instructions -->
+                <div class="card mt-5">
+                    <div class="card-header bg-light">
+                        <h5 class="mb-0">
+                            <i class="fas fa-question-circle me-2"></i>
+                            How to Use
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <ol class="mb-0">
+                            <li>Upload your PDF file by dragging and dropping it onto the upload area or clicking to browse.</li>
+                            <li>Enter a strong password (minimum 4 characters) to protect your PDF.</li>
+                            <li>Click the "Protect PDF" button to start the encryption process.</li>
+                            <li>Wait for the encryption to complete (usually takes a few seconds).</li>
+                            <li>Your encrypted PDF file will automatically download to your device.</li>
+                            <li>Remember your password - you'll need it to open the protected PDF file.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Ad Banner -->
+    <div class="ad-banner-bottom bg-light py-4">
+        <div class="container">
+            <div class="ad-placeholder">
+                <div class="ad-content">
+                    <span class="text-muted">Advertisement Space</span>
+                    <div class="ad-size">728x90</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Footer -->
+    <footer class="footer bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Company Info -->
+                <div class="col-lg-4 mb-4">
+                    <h5 class="text-primary mb-3">
+                        <i class="fas fa-tools me-2"></i>Toolverse
+                    </h5>
+                    <p class="text-white-50" style="color: rgba(255, 255, 255, 0.8) !important;">
+                        Your one-stop destination for 200+ free online tools. From PDF converters to calculators, 
+                        we provide everything you need to get things done efficiently.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="text-primary mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="../../index.html" class="text-white text-decoration-none" style="color: #cbd5e0 !important;">Home</a></li>
+                        <li><a href="../../about.html" class="text-white text-decoration-none" style="color: #cbd5e0 !important;">About</a></li>
+                        <li><a href="../../contact.html" class="text-white text-decoration-none" style="color: #cbd5e0 !important;">Contact</a></li>
+                        <li><a href="../privacy.html" class="text-white text-decoration-none" style="color: #cbd5e0 !important;">Privacy Policy</a></li>
+                        <li><a href="../terms.html" class="text-white text-decoration-none" style="color: #cbd5e0 !important;">Terms of Service</a></li>
+                    </ul>
+                </div>
+
+                <!-- Tool Categories -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6 class="text-primary mb-3">Tool Categories</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="../../index.html#pdf-tools" class="text-white text-decoration-none" style="color: #cbd5e0 !important;">PDF Tools</a></li>
+                        <li><a href="../../index.html#image-tools" class="text-white text-decoration-none" style="color: #cbd5e0 !important;">Image Tools</a></li>
+                        <li><a href="../../index.html#seo-tools" class="text-white text-decoration-none" style="color: #cbd5e0 !important;">SEO Tools</a></li>
+                        <li><a href="../../index.html#text-tools" class="text-white text-decoration-none" style="color: #cbd5e0 !important;">Text Tools</a></li>
+                        <li><a href="../../index.html#developer-tools" class="text-white text-decoration-none" style="color: #cbd5e0 !important;">Developer Tools</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6 class="text-primary mb-3">Contact Info</h6>
+                    <ul class="list-unstyled" style="color: rgba(255, 255, 255, 0.8) !important;">
+                        <li><i class="fas fa-envelope me-2"></i>info@toolverse.com</li>
+                        <li><i class="fas fa-phone me-2"></i>+1 (555) 123-4567</li>
+                        <li><i class="fas fa-map-marker-alt me-2"></i>123 Tool Street, Tech City</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <hr class="my-4" style="border-color: rgba(255, 255, 255, 0.2) !important;">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0" style="color: rgba(255, 255, 255, 0.8) !important;">
+                        &copy; 2024 <span class="text-primary">Toolverse</span>. All rights reserved.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0" style="color: rgba(255, 255, 255, 0.8) !important;">
+                        Made with <i class="fas fa-heart text-danger"></i> for the community
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // File upload handling
+        const uploadArea = document.getElementById('uploadArea');
+        const fileInput = document.getElementById('fileInput');
+        const fileInfo = document.getElementById('fileInfo');
+        const protectBtn = document.getElementById('protectBtn');
+        const uploadForm = document.getElementById('uploadForm');
+        const progressContainer = document.getElementById('progressContainer');
+        const passwordInput = document.getElementById('password');
+
+        // Drag and drop functionality
+        uploadArea.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadArea.classList.add('dragover');
+        });
+
+        uploadArea.addEventListener('dragleave', () => {
+            uploadArea.classList.remove('dragover');
+        });
+
+        uploadArea.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadArea.classList.remove('dragover');
+            const files = e.dataTransfer.files;
+            if (files.length > 0) {
+                handleFile(files[0]);
+            }
+        });
+
+        // Click to upload
+        uploadArea.addEventListener('click', () => {
+            fileInput.click();
+        });
+
+        // File input change
+        fileInput.addEventListener('change', (e) => {
+            if (e.target.files.length > 0) {
+                handleFile(e.target.files[0]);
+            }
+        });
+
+        // Password input change
+        passwordInput.addEventListener('input', () => {
+            updateProtectButton();
+        });
+
+        // Handle file selection
+        function handleFile(file) {
+            // Validate file type
+            const allowedTypes = ['.pdf'];
+            const fileExtension = '.' + file.name.split('.').pop().toLowerCase();
+            
+            if (!allowedTypes.includes(fileExtension)) {
+                alert('Please select a valid PDF file');
+                return;
+            }
+
+            // Validate file size (50MB)
+            if (file.size > 50 * 1024 * 1024) {
+                alert('File size must be less than 50MB');
+                return;
+            }
+
+            // Show file info
+            document.querySelector('.file-name').textContent = file.name;
+            document.querySelector('.file-size').textContent = formatFileSize(file.size);
+            fileInfo.classList.remove('d-none');
+            uploadArea.classList.add('d-none');
+            updateProtectButton();
+        }
+
+        // Update protect button state
+        function updateProtectButton() {
+            const hasFile = fileInput.files.length > 0;
+            const hasPassword = passwordInput.value.trim().length >= 4;
+            protectBtn.disabled = !(hasFile && hasPassword);
+        }
+
+        // Remove file
+        document.getElementById('removeFile').addEventListener('click', () => {
+            fileInput.value = '';
+            fileInfo.classList.add('d-none');
+            uploadArea.classList.remove('d-none');
+            updateProtectButton();
+        });
+
+        // Format file size
+        function formatFileSize(bytes) {
+            if (bytes === 0) return '0 Bytes';
+            const k = 1024;
+            const sizes = ['Bytes', 'KB', 'MB', 'GB'];
+            const i = Math.floor(Math.log(bytes) / Math.log(k));
+            return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
+        }
+
+        // Form submission
+        uploadForm.addEventListener('submit', (e) => {
+            if (!fileInput.files.length) {
+                e.preventDefault();
+                alert('Please select a file to protect');
+                return;
+            }
+
+            if (passwordInput.value.trim().length < 4) {
+                e.preventDefault();
+                alert('Password must be at least 4 characters long');
+                return;
+            }
+
+            // Show progress
+            progressContainer.classList.remove('d-none');
+            protectBtn.disabled = true;
+            protectBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Encrypting...';
+
+            // Simulate progress
+            let progress = 0;
+            const progressBar = document.querySelector('.progress-bar');
+            const interval = setInterval(() => {
+                progress += Math.random() * 15;
+                if (progress > 90) progress = 90;
+                progressBar.style.width = progress + '%';
+            }, 200);
+
+            // Reset after 10 seconds (in case of error)
+            setTimeout(() => {
+                clearInterval(interval);
+                progressBar.style.width = '100%';
+                progressContainer.classList.add('d-none');
+                protectBtn.disabled = false;
+                protectBtn.innerHTML = '<i class="fas fa-shield-alt me-2"></i>Protect PDF';
+            }, 10000);
+        });
+    </script>
+</body>
+</html>
+
